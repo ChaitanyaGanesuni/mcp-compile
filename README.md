@@ -2,6 +2,10 @@
 
 Paste a link to an API's docs. Get a working, tested MCP server that Claude Desktop, Cursor or Claude Code can use.
 
+[![A link to the US weather API is pasted in. A small factory sorts its endpoints, labels the ones Claude picks and loads the tested tools onto a truck. Then Claude uses them to answer a question about the weather.](docs/factory.webp)](docs/factory.mp4)
+
+*A real build of the US National Weather Service API and a real question, replayed and sped up. [Watch it full size](docs/factory.mp4).*
+
 ```bash
 mcp-compile
 ```

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Compile any API's docs into a tested MCP server, with tool descriptions written by Claude Code",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "bin": {
     "mcp-compile": "dist/cli.js"

@@ -135,4 +135,6 @@ npm run dev -- <source> [options]
 
 `src/compile.ts` is the pipeline: load (`src/load`) → choose and describe (`src/ai`) → build tools (`src/tools.ts`, `src/schema.ts`) → write (`src/generate.ts`) → test (`src/verify.ts`). The generated server's code is in `templates/server`. Each stage also emits events (`src/events.ts`), and both the terminal picture (`src/ui.ts`) and the factory are drawn from those. The page (`src/inspector/page`) is plain HTML, CSS and JavaScript with no build step: `factory.js`, `town.js` and `lane.js` are the three scenes, `world.js` draws them, and `build.js`, `ask.js` and `workbench.js` are the words around them.
 
-The page bundles [three.js](https://threejs.org) (MIT) and the Fredoka and Figtree typefaces (SIL Open Font License). The licences are beside them in `src/inspector/page/vendor` and `src/inspector/page/fonts`.
+## Licence
+
+[MIT](LICENSE). The page also bundles [three.js](https://threejs.org) (MIT) and the Fredoka and Figtree typefaces (SIL Open Font License). The licences are beside them in `src/inspector/page/vendor` and `src/inspector/page/fonts`.
